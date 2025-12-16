@@ -1,0 +1,6 @@
+streamlit
+openai
+PyMuPDF
+Pillow
+pytesseract
+python-dotenv
